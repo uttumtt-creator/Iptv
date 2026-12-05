@@ -1007,11 +1007,11 @@
       "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
       "timeout": 10
     },
-        {
+    {
       "name": "线路4",
       "type": 0,
       "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u"
-    }
+    },
     {
       "name": "线路5",
       "type": 0,
