@@ -117,42 +117,6 @@ http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
 http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
 #EXTINF:-1 group-title="🇹🇼台湾",唯心电视
 http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
-#EXTINF:-1 group-title="台灣",年代新闻
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldJZ1FVSTlRVWU0elo2bFpOU05WcmZPVkNzSVZDZWw2aUlNZE4waHxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD1lMjhiOTM5MiZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",TVBS News 新聞台
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak5TV1FjbmJWcmZPVkNzSVZDZWw2aUlNZE4waHxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD1lNTMxMjBmYSZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",東森新聞 ETTV News
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldxQjY1ejR6WjZsak50OFFaZTh2Wm5CalJCbDZQRnxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD05NGM0MGE2NSZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",東森財經新聞 ETTV Business
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldxQjY1ekxRVWVLdlVJY1pOU05WcmZPVkNzSVZDZWw2aUlNZE4waHxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD02YjQzMGY2OCZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",中天新聞 CTI News
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoalduQnZVSWU2TmR1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPWJkZTQ2Y2VjJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",非凡新聞台
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoald6ZXZVenlWUkllNk5uYjY1NjRqTnQ4UVplOHZabkJqUkJsNlBGfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPWUzYWFkMzBmJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",台視新聞台 TTV News
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak5TQjZSSWU2Tm5iNjU2NGpOdDhRWmU4dlpuQmpSQmw2UEZ8Y2Q9Nzg3NjU0NGQmY249OGZmMWMxNzcmY3A9NDFmYTI1MjkmY3U9OGFiYWIxNGImcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",民視新聞台 FTV News
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoald6QjZSSWU2YWZCUVVlTlFVaHVwQzJ5eFUyZ3BOXzRWUG5hQW18Y2Q9Nzg3NjU0NGQmY249OGZmMWMxNzcmY3A9ZjZlZTRmNDAmY3U9OGFiYWIxNGImcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",寰宇新聞台
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoald5YVFVSUk2WnlnVmM2ZVZlZkI2V2h1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPWMzY2U4ZTgzJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",中視新聞台
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak5nR1ZXSWNwV3lnVlJxTnBhZkI2V2h1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPTljMDJiZTIwJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",壹新闻
-https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak5lZ1ZScU5wN2ZPVkNzSVZDZWw2aUlNZE4waHxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD1jM2JjM2JkNiZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="台灣",TVBS新聞
-https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
-#EXTINF:-1 group-title="台灣",东森新闻
-https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
-#EXTINF:-1 group-title="台灣",镜新闻
-undefined
-#EXTINF:-1 group-title="台灣",民视新闻
-https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
-#EXTINF:-1 group-title="台灣",华视新闻
-https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
-#EXTINF:-1 group-title="台灣",中视新闻
-https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
-#EXTINF:-1 group-title="台灣",三立新闻
-https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
 #EXTINF:-1 group-title="台灣",TVBS 歡樂台
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak5TV1Fjbkc2VXM0VkNxYjY1NjRqTnQ4UVplOHZabkJqUkJsNlBGfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPTAwMzc0MDQ0JmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",TVBS HD
@@ -221,6 +185,8 @@ https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldzaFZlZkI2V2h1cEMyeXhV
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldnZ1ZSNkJ2VXM0dlVJQlZzZkI2V2h1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPTcwM2QzMTkwJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",CINEMAX
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoalduZ1ZScU1RWnliNjU2NGpOdDhRWmU4dlpuQmpSQmw2UEZ8Y2Q9Nzg3NjU0NGQmY249OGZmMWMxNzcmY3A9YTA3YTQwNjgmY3U9OGFiYWIxNGImcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",年代新闻
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldJZ1FVSTlRVWU0elo2bFpOU05WcmZPVkNzSVZDZWw2aUlNZE4waHxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD1lMjhiOTM5MiZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",纬来日本台
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak56Z3pDcXVWQ3M0ekNneXBDczRqTnQ4UVplOHZabkJqUkJsNlBGfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPTdiM2I1ZjVkJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",纬来电影台
@@ -275,6 +241,20 @@ https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak5ldXhVZmI2NTY0ak50OFFa
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldhZXZaZXlWVWZXdlVxYjY1NjRqTnQ4UVplOHZabkJqUkJsNlBGfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPTU3ZWZiYzQ0JmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",爱尔达戏剧台
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldxODZDczlwUnNNUXFmQjZXaHVwQzJ5eFUyZ3BOXzRWUG5hQW18Y2Q9Nzg3NjU0NGQmY249OGZmMWMxNzcmY3A9Mjc1ZDk5ZjgmY3U9OGFiYWIxNGImcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",TVBS News 新聞台
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak5TV1FjbmJWcmZPVkNzSVZDZWw2aUlNZE4waHxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD1lNTMxMjBmYSZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",東森新聞 ETTV News
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldxQjY1ejR6WjZsak50OFFaZTh2Wm5CalJCbDZQRnxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD05NGM0MGE2NSZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",東森財經新聞 ETTV Business
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldxQjY1ekxRVWVLdlVJY1pOU05WcmZPVkNzSVZDZWw2aUlNZE4waHxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD02YjQzMGY2OCZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",中天新聞 CTI News
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoalduQnZVSWU2TmR1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPWJkZTQ2Y2VjJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",非凡新聞台
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoald6ZXZVenlWUkllNk5uYjY1NjRqTnQ4UVplOHZabkJqUkJsNlBGfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPWUzYWFkMzBmJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",台視新聞台 TTV News
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak5TQjZSSWU2Tm5iNjU2NGpOdDhRWmU4dlpuQmpSQmw2UEZ8Y2Q9Nzg3NjU0NGQmY249OGZmMWMxNzcmY3A9NDFmYTI1MjkmY3U9OGFiYWIxNGImcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",民視新聞台 FTV News
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoald6QjZSSWU2YWZCUVVlTlFVaHVwQzJ5eFUyZ3BOXzRWUG5hQW18Y2Q9Nzg3NjU0NGQmY249OGZmMWMxNzcmY3A9ZjZlZTRmNDAmY3U9OGFiYWIxNGImcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",Elta体育1台
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldxODZDc2xwQ2Y3NkVzYjY1NjRqTnQ4UVplOHZabkJqUkJsNlBGfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPWFlZGEyZTIwJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",Elta體育2台
@@ -287,6 +267,10 @@ https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldxODZDc2xwQ2Y3NjVkQlpO
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldKdXBXZWNWVzJSZGVmQjZXaHVwQzJ5eFUyZ3BOXzRWUG5hQW18Y2Q9Nzg3NjU0NGQmY249OGZmMWMxNzcmY3A9MjM0YjEyOWUmY3U9OGFiYWIxNGImcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",博斯网球 HD
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldKdXBXZUJ6VUk0dlpuYjY1NjRqTnQ4UVplOHZabkJqUkJsNlBGfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPTMzZjExNWJmJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",寰宇新聞台
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoald5YVFVSUk2WnlnVmM2ZVZlZkI2V2h1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPWMzY2U4ZTgzJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",中視新聞台
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak5nR1ZXSWNwV3lnVlJxTnBhZkI2V2h1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPTljMDJiZTIwJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",探索频道
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldTZ3BXbnU2UnE3eFVuR1pOU05WcmZPVkNzSVZDZWw2aUlNZE4waHxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD0yNTI2MmVlNCZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",DAZN 1
@@ -297,6 +281,22 @@ https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldTeXhSaDdaTlNOVnJmT1ZD
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldueTZDbkdwQzJ5eHFmQjZXaHVwQzJ5eFUyZ3BOXzRWUG5hQW18Y2Q9Nzg3NjU0NGQmY249OGZmMWMxNzcmY3A9MDY2NDk1MmQmY3U9OGFiYWIxNGImcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="台灣",动物星球
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldzNHZVYXlWNXQ4UVVJZTZzZkI2V2h1cEMyeXhVMmdwTl80VlBuYUFtfGNkPTc4NzY1NDRkJmNuPThmZjFjMTc3JmNwPTI3NjAwMTJlJmN1PThhYmFiMTRiJnJwPWRQX0JqTGRCakwxbG5paDJuRUY&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",壹新闻
+https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoak5lZ1ZScU5wN2ZPVkNzSVZDZWw2aUlNZE4waHxjZD03ODc2NTQ0ZCZjbj04ZmYxYzE3NyZjcD1jM2JjM2JkNiZjdT04YWJhYjE0YiZycD1kUF9CakxkQmpMMWxuaWgybkVG&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="台灣",TVBS新聞
+https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
+#EXTINF:-1 group-title="台灣",东森新闻
+https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+#EXTINF:-1 group-title="台灣",镜新闻
+undefined
+#EXTINF:-1 group-title="台灣",民视新闻
+https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
+#EXTINF:-1 group-title="台灣",华视新闻
+https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
+#EXTINF:-1 group-title="台灣",中视新闻
+https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
+#EXTINF:-1 group-title="台灣",三立新闻
+https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
 #EXTINF:-1 group-title="台灣",LIVE三立
 https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
 #EXTINF:-1 group-title="泰國",Channel 3 Thailand
@@ -369,18 +369,6 @@ https://live.catvod.com/playlist.m3u?id=fx%3AaHR0cHM6Ly9pcHR2LmNhdHZvZC5jb20vZmV
 https://live.catvod.com/playlist.m3u?id=fx%3AaHR0cHM6Ly9pcHR2LmNhdHZvZC5jb20vZmVuZ3Nob3dzL2xpdmUvZmh6eC5mbHY_ZXhwPTE3OTgxOTA1Mjcmc2lnPWRjYjkxZWNhNmI0ZGEzOWE0NDk4Y2JmZmVlM2MyMDcyMjA0NjExNDY1OTk1NzRjMDZiZGVmMTlmOWM1ODkxNGE&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="香港",凤凰卫视香港台
 https://live.catvod.com/playlist.m3u?id=fx%3AaHR0cHM6Ly9pcHR2LmNhdHZvZC5jb20vZmVuZ3Nob3dzL2xpdmUvZmhoay5mbHY_ZXhwPTE3OTgxOTA1Mjcmc2lnPTQ5YzY4NjYzZTk2ZGQ2MDNhZTZkZjg5ZDY1MmNiZDI2ZDJlYTUzYzZhYzFmZDM2YWVjYTE5NDFmOTRhOTE2OWY&tk=89b7d0e10817d95c8af6f74256d7fdd2
-#EXTINF:-1 group-title="哈密/Hami",Hami大聯盟1
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=8
-#EXTINF:-1 group-title="哈密/Hami",Hami大聯盟2
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=8
-#EXTINF:-1 group-title="哈密/Hami",Hami足球1
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=8
-#EXTINF:-1 group-title="哈密/Hami",Hami WBC1
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=8
-#EXTINF:-1 group-title="哈密/Hami",Hami體育1
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=8
-#EXTINF:-1 group-title="哈密/Hami",Hami體育2
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=8
 #EXTINF:-1 group-title="新聞頻道",ABC News
 https://live.catvod.com/playlist.m3u?id=L2xyL2RMUTJkTFRoaldzclFXSWU2Tm5ielcydWpOdDhRWmU4dlpuQmpSQmw2UEZ8Y2Q9Nzg3NjU0NGQmY249OGZmMWMxNzcmY3A9NTQyOTgzZTkmY3U9OGFiYWIxNGImcnA9ZFBfQmpMZEJqTDFsbmloMm5FRg&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="新聞頻道",CBS HD
@@ -6249,3 +6237,15 @@ https://live.catvod.com/playlist.m3u?id=fx%3AaHR0cHM6Ly9pcHR2LmNhdHZvZC5jb20va2Y
 https://live.catvod.com/playlist.m3u?id=fx%3AaHR0cHM6Ly9pcHR2LmNhdHZvZC5jb20va2YvY2F0dm9kX2NvbT90b2tlbj04Yjc3Y2UyZGRmYTc0MTAyNTc1NDQ3YzE4NjFiYTk5NjM4ZjY5ODZjZWY5NDMxMDc1YzUwYjUxYWYzZDU1YzY2MmFkYjZhMDhiNjAyYzM5ZjkzZDQ5OWFhZmFhZmM3M2ZhNWI3OTNiNWE5ZGY5NDBlYWJjNjdlOWRjOTEzMjQ2YjZiOTg4OTgwYTg1OGQ3MWIwYTU0MzQ4Yjg2ZDVkMzE2NWU3YTgzZDUyNDgyN2I0YzJmMjY4ZjZmM2VmYzkwNDY5ZmNkNTdhNTAzNzViMmMxODM3ODU3YTgwN2RjYTU2OTMxNjkxMjQ0OTg4OWI4OTYyMGJhMzc0YzI3OTRmMTdmMDIwODNmNGY2MDlkZGM2NTBhOTQwZThkYzQ2NThmMTE5MTg2YTA0ZjBkZTFmZDA5ZjA0NWJkNDFkOGQ3OWMzZDFiMzExYmFjZjVjNg&tk=89b7d0e10817d95c8af6f74256d7fdd2
 #EXTINF:-1 group-title="其他",林同 vs TNG太原 [越南甲]-(原声4)
 https://live.catvod.com/playlist.m3u?id=fx%3AaHR0cHM6Ly9pcHR2LmNhdHZvZC5jb20va2YvY2F0dm9kX2NvbT90b2tlbj0xMGVhZjQ1Njc3MTNjMzFiODIzMDlhYTIzNDM4MjkwNGFlMzBmOWJmYTZhYTg0MGY1MTY2YmQxYWM4OTFkMDJkYjI4MDg5MmE5OTFmNGM2M2NhZGExNmU0MDlhMWI1OTMwZDFiMDBiZjc3YzRlMzU3ZWY3OGEwNTAyZTUwYjc3M2FkMDFjMzcyYjJlYmNiNmFjNjhlNjcxNDIwNDYwNjUyMTE1NzhhODI4YjYxNjRjZDJkZDgzNGUxNjAxM2IwMWY5MjRkZmMxZTgyNTBlMmVhMTJjNzQyZTQxZThhYTk2MzM3NDRhNjM4ZWFlZGNhZTA0OGI5Yjc0ODE0YTVlOTMzZDk2ZWM5OTVmNGEwOGE1MmVlYTNmOThhNTk4MWU0NmFlZDA5Nzc2ZWMxNzQ0NzY0MDY0MGJlNDljYWEyOWEyNTBlZmNjOWRiMmJlYw&tk=89b7d0e10817d95c8af6f74256d7fdd2
+#EXTINF:-1 group-title="其他",Hami大聯盟1
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=8
+#EXTINF:-1 group-title="其他",Hami大聯盟2
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=8
+#EXTINF:-1 group-title="其他",Hami足球1
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=8
+#EXTINF:-1 group-title="其他",Hami WBC1
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=8
+#EXTINF:-1 group-title="其他",Hami體育1
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=8
+#EXTINF:-1 group-title="其他",Hami體育2
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=8
